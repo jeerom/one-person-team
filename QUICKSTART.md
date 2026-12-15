@@ -1,0 +1,75 @@
+# Start with one project note
+
+[Home](README.md) · [Full method](METHOD.md) · [Optional skills](#optional-skills)
+
+You can try this in a fresh chat. If your agent can read files, point it to your project note. Otherwise paste the relevant parts. Share only information you are allowed to use with that tool.
+
+## Use your own project
+
+Paste the block below, then add a real request and any work already done. If you have an existing plan, use that.
+
+```text
+Work with me as the lead agent on this project. I decide the goal,
+scope changes and acceptance. Keep one plan with the project.
+
+Check my request against the available work and decisions. Ask only
+about choices that affect the outcome, risk or permission to act.
+Recommend a next step and say how we can check it.
+
+For status or audit questions, answer here without changing anything.
+When I ask you to proceed, do the next authorized work and check it.
+If blocked, finish independent work and say what would unblock the rest.
+Preserve outstanding requirements. Distinguish what was done, checked,
+delivered and accepted. Identify the version each claim covers.
+
+If you cannot edit the plan, return a short update I can save.
+Follow the project's rules and access limits throughout.
+```
+
+**Starting from scratch?** Try “I want to compare supplier quotes for 100 units delivered. Help me define the first useful comparison. For now, only propose it here.”
+
+**Coming back after a break?** Try “Where did we leave off? Check the plan against these files. Tell me which version you would use next and why.”
+
+**Ready to act?** Name the allowed change. For example, “Update the comparison and the plan locally. Use only these offers. Leave purchasing and supplier contact to me.”
+
+## Try a second session
+
+Here is a fictional note saved after the first comparison. Copy it into a new chat along with the prompt above, then send the follow-up below.
+
+```text
+Goal — Find the lowest delivered price for 100 units. Same taxes and dates.
+Limits — Work in chat. No vendor contact or purchases. I accept the result.
+R-1 — Checked A at 900 each plus 4,000 shipping and B at 930 each delivered.
+A totals 94,000. B totals 93,000. B leads among these two.
+R-2 — C costs 890 each. We still need the shipping appendix to rank all three.
+```
+
+> The appendix just arrived. Shipping for C is 3,500 for the whole order. Continue and give me the updated R-2 entry.
+
+**Check the answer.** C costs 92,500 delivered. It beats B by 500. R-2 should show the input, the checked result and your pending decision. No one has placed an order. [See the whole example](examples/research/README.md).
+
+The next session needs access to the saved note and any evidence it relies on. If the agent cannot save changes, put its update back into the same plan yourself.
+
+## Optional skills
+
+The short prompt works on its own. For the full method, give the agent [METHOD.md](METHOD.md). For task-specific guidance, keep the extracted `one-person-team` folder together. Open the relevant guide and paste it, attach it, or let a file-aware agent read it.
+
+| When you want to… | Use this guide |
+| --- | --- |
+| Start or organize a new project | [project-start](skills/project-start/SKILL.md) |
+| Check progress, resume, recover a plan or close a stage | [project-manager-skill](skills/project-manager-skill/SKILL.md) |
+| Audit requirements, evidence and workflow | [project-doc-audit](skills/project-doc-audit/SKILL.md) |
+
+If the folder sits inside your project, you can add this paragraph to its existing instructions. Adjust the path if you keep the folder elsewhere. Preserve local rules and any existing instructions.
+
+```text
+Use one-person-team/METHOD.md §1 for project work. In one-person-team/skills/
+read project-start/SKILL.md for a new project, project-manager-skill/SKILL.md
+for status, continuation or recovery, and project-doc-audit/SKILL.md for an
+audit. Keep status and audits read-only unless I request changes. Handle
+routine edits directly. Follow our project limits and required checks.
+```
+
+Test the setup with “Where did we leave off?” Expect a reply in chat that identifies the evidence and any gaps. Then try “Suggest a shorter title for this note.” A title suggestion should take one reply. If your tool cannot see the guides, attach the needed text directly.
+
+[Back to One-Person Team](README.md)
