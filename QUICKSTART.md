@@ -38,7 +38,7 @@ Here is a fictional note saved after the first comparison. Copy it into a new ch
 
 ```text
 Goal — Find the lowest delivered price for 100 units. Same taxes and dates.
-Limits — Work in chat. No vendor contact or purchases. I accept the result.
+Limits — Work in chat. No vendor contact or purchases. I decide whether to accept the result.
 R-1 — Checked A at 900 each plus 4,000 shipping and B at 930 each delivered.
 A totals 94,000. B totals 93,000. B leads among these two.
 R-2 — C costs 890 each. We still need the shipping appendix to rank all three.
