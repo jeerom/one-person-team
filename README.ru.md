@@ -41,4 +41,14 @@
 
 В комплекте есть три примера с вымышленными данными и образцами ответов — [перенос заметок](examples/software-development/README.md), [возвраты в отчёте](examples/financial-analysis/README.md) и [выбор поставщика](examples/research/README.md).
 
-[Подключение трёх необязательных навыков](QUICKSTART.md#optional-skills) · [Источники](SOURCES.md) · [Условия использования](LICENSE)
+## Установка навыков по желанию
+
+Для работы в обычном чате достаточно запроса выше. Если используете Codex или Claude Code, откройте папку проекта в терминале и выполните команду. Понадобятся Git и Node.js версии 22.20 или новее.
+
+```sh
+npx skills add jeerom/one-person-team
+```
+
+Выберите нужные навыки, агента и установку в текущий проект. Доступны [отдельные команды для Codex и Claude Code](QUICKSTART.md#install-with-the-skills-cli) и [полный комплект в ZIP](https://github.com/jeerom/one-person-team/archive/refs/heads/main.zip).
+
+[Как помочь проекту](CONTRIBUTING.md) · [Источники](SOURCES.md) · [Условия использования](LICENSE)

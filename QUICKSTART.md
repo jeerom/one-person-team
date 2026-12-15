@@ -38,7 +38,7 @@ Here is a fictional note saved after the first comparison. Copy it into a new ch
 
 ```text
 Goal — Find the lowest delivered price for 100 units. Same taxes and dates.
-Limits — Work in chat. No vendor contact or purchases. I accept the result.
+Limits — Work in chat. No vendor contact or purchases. I decide whether to accept the result.
 R-1 — Checked A at 900 each plus 4,000 shipping and B at 930 each delivered.
 A totals 94,000. B totals 93,000. B leads among these two.
 R-2 — C costs 890 each. We still need the shipping appendix to rank all three.
@@ -52,7 +52,7 @@ The next session needs access to the saved note and any evidence it relies on. I
 
 ## Optional skills
 
-The short prompt works on its own. For the full method, give the agent [METHOD.md](METHOD.md). For task-specific guidance, keep the extracted `one-person-team` folder together. Open the relevant guide and paste it, attach it, or let a file-aware agent read it.
+The short prompt works on its own. For guidance on a particular task, choose a skill below. You can paste its text into a chat, attach the file or install it in a project.
 
 | When you want to… | Use this guide |
 | --- | --- |
@@ -60,7 +60,41 @@ The short prompt works on its own. For the full method, give the agent [METHOD.m
 | Check progress, resume, recover a plan or close a stage | [project-manager-skill](skills/project-manager-skill/SKILL.md) |
 | Audit requirements, evidence and workflow | [project-doc-audit](skills/project-doc-audit/SKILL.md) |
 
-If the folder sits inside your project, you can add this paragraph to its existing instructions. Adjust the path if you keep the folder elsewhere. Preserve local rules and any existing instructions.
+### Install with the Skills CLI
+
+Run these commands from the project where you want the skills. The [Skills CLI](https://github.com/vercel-labs/skills/blob/main/docs/commands.md#skills-add) needs Git and Node.js 22.20 or newer. The first command lists the available skills without installing them.
+
+```sh
+npx skills add jeerom/one-person-team --list
+```
+
+Choose **one** of the following options. Each command targets the current project. Check for existing skills with the same names first.
+
+**Codex · all three skills**
+
+```sh
+npx skills add jeerom/one-person-team --project --agent codex --skill '*'
+```
+
+**Codex · resume a project**
+
+```sh
+npx skills add jeerom/one-person-team --project --agent codex --skill project-manager-skill
+```
+
+**Claude Code · resume a project**
+
+```sh
+npx skills add jeerom/one-person-team --project --agent claude-code --skill project-manager-skill
+```
+
+Review the destination and confirm the installation. If the CLI offers the separate `find-skills` skill, you can decline it.
+
+Look for `SKILL.md` and `LICENSE` under `.agents/skills/<name>/` for Codex or `.claude/skills/<name>/` for Claude Code. The CLI records the source in `skills-lock.json`. These paths were checked with Skills CLI 1.11.0. To check the agent itself, open a fresh session in that project and try the [status question](#check-the-setup).
+
+### Use the full kit without installing anything
+
+The CLI installs the selected skills. To include [METHOD.md](METHOD.md) and the examples, [download the complete kit](https://github.com/jeerom/one-person-team/archive/refs/heads/main.zip) and unzip it. If you keep the extracted folder in your project, name it `one-person-team` or adjust the paths below to match. You can add this paragraph to your existing project instructions while preserving local rules.
 
 ```text
 Use one-person-team/METHOD.md §1 for project work. In one-person-team/skills/
@@ -70,6 +104,8 @@ audit. Keep status and audits read-only unless I request changes. Handle
 routine edits directly. Follow our project limits and required checks.
 ```
 
-Test the setup with “Where did we leave off?” Expect a reply in chat that identifies the evidence and any gaps. Then try “Suggest a shorter title for this note.” A title suggestion should take one reply. If your tool cannot see the guides, attach the needed text directly.
+### Check the setup
+
+Give the agent the [sample note](#try-a-second-session) without the shipping appendix. Ask “Where did we leave off?” It should report that B leads among the confirmed offers, C still needs a shipping quote and no files have changed. Then try “Suggest a shorter title for this note.” A title suggestion should take one reply. If your tool cannot see the guides, attach the needed text directly.
 
 [Back to One-Person Team](README.md)
