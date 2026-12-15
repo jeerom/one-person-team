@@ -2,9 +2,9 @@
 
 **Run a project with an AI agent and pick it up again in a fresh chat.**
 
-One-Person Team is a lightweight project management method for solo work with AI. You set the goal, make the decisions that change it, and judge the result. The agent does the work, keeps one plan current, and shows what it checked. The plan stays with the project so you can switch chats or tools.
+You set the goal and decide when the result is ready. Your agent does the work, keeps one plan current and shows what it checked. Save that plan with the project so you can switch chats or tools without retelling the whole story.
 
-[Quick start](QUICKSTART.md) · [The method](METHOD.md) · [Worked examples](#try-a-worked-example) · [Русский](README.ru.md)
+[Quick start](QUICKSTART.md) · [Install skills](#install-the-optional-skills) · [The method](METHOD.md) · [Examples](#try-a-worked-example) · [Contribute](CONTRIBUTING.md) · [Русский](README.ru.md)
 
 ## Try it in one message
 
@@ -41,16 +41,24 @@ For a typo, just ask for the edit. Use the method when work spans sessions, vers
 
 ## Try a worked example
 
-Each fictional case shows a prompt, a reply that misses something, a reply using the method and an entry in the project plan. The replies are illustrations.
+Each fictional case includes a prompt you can try, two illustrative replies and a plan entry you can reuse.
 
 - **[Move 120 notes](examples/software-development/README.md)** · Every ID survived. Why does one link open the wrong note?
 - **[Check an April report](examples/financial-analysis/README.md)** · One order balances, yet the total is off by 500.
 - **[Compare three suppliers](examples/research/README.md)** · One shipping price is missing. How much could it change the decision?
 
-## Use it again
+## Install the optional skills
 
-Keep [the method](METHOD.md) with your project or use the [short prompt](QUICKSTART.md#use-your-own-project). Three optional [agent skills](QUICKSTART.md#optional-skills) cover starting, resuming and auditing. Everything here is plain text.
+Use the [short prompt](QUICKSTART.md#use-your-own-project) in any chat. If you use an agent such as Codex or Claude Code, you can also install the guides for starting, resuming and auditing projects. Run this in your project folder with Git and Node.js 22.20 or newer.
 
-Tried it? Open an issue with a small, anonymized example. What did you ask, what did the agent miss or catch, and what did you still have to do yourself? Please leave out private files and conversations.
+```sh
+npx skills add jeerom/one-person-team
+```
+
+Choose the skills, your agent and project scope when prompted. [See the commands for one skill or all three](QUICKSTART.md#install-with-the-skills-cli) or [download the complete Markdown kit](https://github.com/jeerom/one-person-team/archive/refs/heads/main.zip).
+
+## Help improve the method
+
+What happened when you reopened a project in a new chat? [Share a small, anonymized example](https://github.com/jeerom/one-person-team/issues/new) or [pick a first task](https://github.com/jeerom/one-person-team/issues?q=is%3Aissue%20is%3Aopen%20label%3A%22good%20first%20issue%22). The [contribution guide](CONTRIBUTING.md) shows what makes a report useful. Please keep private files and conversations out of public issues.
 
 **PM 2.3** · [Sources and acknowledgments](SOURCES.md) · [CC BY 4.0 for the guides and examples, MIT for the skills](LICENSE)
