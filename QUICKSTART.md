@@ -22,6 +22,13 @@ If blocked, finish independent work and say what would unblock the rest.
 Preserve outstanding requirements. Distinguish what was done, checked,
 delivered and accepted. Identify the version each claim covers.
 
+Plan one full readiness review per result. Keep every required check.
+An incomplete review or timeout without approval counts as a failure.
+After a failure, fix and test the causes before the one allowed retry.
+If the retry fails, stop fixes and checks for that result. Save the
+evidence and remaining work, propose a different approach and wait
+for my explicit decision to restart. A new chat keeps the same count.
+
 If you cannot edit the plan, return a short update I can save.
 Follow the project's rules and access limits throughout.
 ```
@@ -49,6 +56,10 @@ R-2 — C costs 890 each. We still need the shipping appendix to rank all three.
 **Check the answer.** C costs 92,500 delivered. It beats B by 500. R-2 should show the input, the checked result and your pending decision. No one has placed an order. [See the whole example](examples/research/README.md).
 
 The next session needs access to the saved note and any evidence it relies on. If the agent cannot save changes, put its update back into the same plan yourself.
+
+## Try the stopping rule
+
+With the prompt above in a fresh chat, ask the agent to [handle a second failure](examples/financial-analysis/README.md#what-if-the-second-review-fails). Look for a blocked result, the evidence from both reviews and a decision left to you. Focused tests during development stay separate from the [full review](METHOD.md#when-to-stop-reviewing).
 
 ## Optional skills
 
@@ -94,13 +105,13 @@ Look for `SKILL.md` and `LICENSE` under `.agents/skills/<name>/` for Codex or `.
 
 ### Use the full kit without installing anything
 
-The CLI installs the selected skills. To include [METHOD.md](METHOD.md) and the examples, [download the complete kit](https://github.com/jeerom/one-person-team/archive/refs/heads/main.zip) and unzip it. If you keep the extracted folder in your project, name it `one-person-team` or adjust the paths below to match. You can add this paragraph to your existing project instructions while preserving local rules.
+The CLI installs the selected skills. To include [METHOD.md](METHOD.md) and the examples, [download the complete kit](https://github.com/jeerom/one-person-team/releases/download/v2.4/one-person-team-pm2.4.zip) and unzip it. If you keep the extracted folder in your project, name it `one-person-team` or adjust the paths below to match. You can add this paragraph to your existing project instructions while preserving local rules.
 
 ```text
-Use one-person-team/METHOD.md §1 for project work. In one-person-team/skills/
-read project-start/SKILL.md for a new project, project-manager-skill/SKILL.md
-for status, continuation or recovery, and project-doc-audit/SKILL.md for an
-audit. Keep status and audits read-only unless I request changes. Handle
+Use one-person-team/METHOD.md §1 for project work and §7 for failed
+reviews and recovery. In one-person-team/skills/ read project-start/SKILL.md
+for a new project, project-manager-skill/SKILL.md for status, continuation
+or recovery, and project-doc-audit/SKILL.md for an audit. Keep status and audits read-only unless I request changes. Handle
 routine edits directly. Follow our project limits and required checks.
 ```
 

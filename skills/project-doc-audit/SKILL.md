@@ -9,7 +9,7 @@ Report in chat by default. Change only what the owner explicitly requests. Keep 
 
 ## Establish scope
 
-Start from the owner's request, approved changes, local rules, current plan and evidence. Follow links to the actual material. Distinguish current rules from historical snapshots. If an earlier audit exists, check its open findings, changes since then and affected original criteria. State missing sources and any sampling limits. For a full audit use the following checks, expanding with the PM 2.3 kit's `METHOD.md` §§4, 8 and 10 when available.
+Start from the owner's request, approved changes, local rules, current plan and evidence. Follow links to the actual material. Distinguish current rules from historical snapshots. If an earlier audit exists, check its open findings, changes since then and affected original criteria. State missing sources and any sampling limits. For a full audit use the following checks, expanding with the PM 2.4 kit's `METHOD.md` §§4, 7, 8 and 10 when available.
 
 | Check | What to look for |
 | --- | --- |
@@ -20,6 +20,12 @@ Start from the owner's request, approved changes, local rules, current plan and 
 | Workflow | Walk through ordinary completion, an owner limit and a missing input. Can independent work continue? Was a recovered plan tried on a real task? |
 
 Check tool fit in the same pass. Separate available, required and demonstrably used tools. Identify unnecessary reading or repeated work with an example. Protect independent review and mandatory controls. Look for data or implementation faults before blaming tools.
+
+## Audit repeated reviews
+
+Trace one requested result across revisions, branches, chats and reviewers. Count one full readiness review with all required approvals, including separate checks before commit, push and merge where applicable. Focused tests and diagnostics are separate. An early rejection, incomplete verdict or timeout without clearance consumes the attempt.
+
+Check whether the agent grouped findings by cause, explained missed errors, assessed changes in scope and verified the fix before the single permitted retry. A second failure, even for a different reason, stops fixes and checks for that result until the owner explicitly authorizes a restart. Identify where work should have stopped, what evidence and remaining work belong in the plan and which independent tasks could continue. An audit alone cannot restart work.
 
 ## Report and repair
 
