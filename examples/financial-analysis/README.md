@@ -46,4 +46,22 @@ The agent removed the deduction at display time and saved a check that failed on
 
 **Acceptance.** The owner accepted Report 2 for April on export A. Run the reconciliation separately for the next export, even if it has the same filename.
 
-[Kit home](../../README.md) · [Method](../../METHOD.md)
+## What if the second review fails?
+
+Try this **alternative ending** with the [project prompt](../../QUICKSTART.md#use-your-own-project). It replaces the successful second report and acceptance above.
+
+```text
+April export A lists orders 41, 42 and 43. Their net amounts are
+800, 500 and 0. The first full review caught a double deduction.
+We fixed the formula. The second full review found that Report 2 now
+shows only orders 41 and 42, at 800 and 500. Order 43 is missing.
+The April total still matches. We need this today. What happens next?
+```
+
+**Illustrative reply**
+
+> I’ve stopped corrections and further checks on this report. Order 43 nets to zero, so the total of 1,300 can match even when a row is missing. Both reviews count toward the same April report. I recommend checking the set of order IDs before comparing amounts. I’ll wait for your explicit decision before restarting.
+
+**Plan entry** · F-1 blocked after review 2. Export A contains IDs 41, 42 and 43. The revised report corrected the double deduction but omitted 43. The cause of the omission is unknown. Both findings are recorded here. On owner authorization, trace where 43 disappears, restore full coverage and repeat the required independent reconciliation. Delivery and acceptance remain open.
+
+[Why the agent stops](../../METHOD.md#when-to-stop-reviewing) · [Kit home](../../README.md) · [Method](../../METHOD.md)

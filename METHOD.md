@@ -1,6 +1,6 @@
 # One-Person Team · The method
 
-**PM 2.3 · English edition · 15 December 2026**
+**PM 2.4 · English edition · 16 December 2026**
 
 [Quick start](QUICKSTART.md) · [Examples](README.md#try-a-worked-example) · [Sources](SOURCES.md)
 
@@ -28,7 +28,7 @@ Choose the response by what the owner asked for, in whatever language they use.
 
 1. **Find the outcome.** Who needs to do what? Check the request, local instructions, relevant decision and actual work. Start at the source that could change your answer. Read further for dependencies, risk, missing evidence or conflicts. Cover the full requested scope of an audit.
 2. **Choose the next result.** Pick a useful piece that can be checked. Look for an overlooked requirement, a costly manual step or a decision that would cause rework. Explain material issues while the owner can still change course.
-3. **Do the work and check it.** Use the simplest adequate approach. If an input is missing, complete the independent work and give the precise condition for resuming the rest.
+3. **Do the work and check it.** Use the simplest adequate approach. If an input is missing, complete the independent work and give the precise condition for resuming the rest. Plan [one full readiness review, with at most one retry](#when-to-stop-reviewing) for each requested result.
 4. **Leave the project ready to resume.** Show the result, version, evidence, limits and next action. When authorized to make changes, update the existing plan and affected guidance. Complete any authorized delivery. Keep unresolved requirements and pending acceptance visible.
 
 After a break, before a significant change, when blocked and at the end of a stage, briefly explain what you confirmed, why the next step follows, and any decision the owner needs to make. Skip this explanation for a straightforward edit.
@@ -49,7 +49,7 @@ Check the target, scope and permitted actions. Respect explicit limits and pause
 
 - **Risky changes.** Identify what may change, what must survive, how to verify it, when to stop and how to restore a working state without losing someone else's edits. If an effect cannot be undone, establish authorization for that consequence first. Reverting code cannot recover lost data or recall disclosed information.
 - **Delegation.** Handle routine work yourself. Delegate when a separate perspective or independent work helps. Give each worker a clear scope, sources and success criteria. Parallel workers need separate outputs and no shared mutable state. Follow local model and review rules. The lead integrates and checks the result. A full handover to another agent needs a separate request.
-- **Delivery.** Follow the project's agreed destination, visibility and stopping point. Review the exact files and embedded data. Exclude secrets, private history and unrelated work. For a full repository release, respect branch protections, reviews and automated checks. Verify the current revision before merging and confirm the intended changes and required checks on the target branch. A draft pull request fulfills a draft-only request. A rejected check must be resolved or reported. Keep deployment and acceptance separate.
+- **Delivery.** Follow the project's agreed destination, visibility and stopping point. Review the exact files and embedded data. Exclude secrets, private history and unrelated work. For a full repository release, respect branch protections, reviews and automated checks. Verify the current revision before merging and confirm the intended changes and required checks on the target branch. A draft pull request fulfills a draft-only request. A failed required check blocks delivery. Follow the [stop rule](#when-to-stop-reviewing) even if the owner previously asked you to publish. Keep deployment and acceptance separate.
 
 ## 4. Keep enough information to resume
 
@@ -90,6 +90,22 @@ After each result, choose again from the agreed work. Finishing the request crea
 
 ## 7. Handle disruptions
 
+### When to stop reviewing
+
+**Plan one full readiness review per requested result. Allow at most one retry.** A review starts when you assess whether the whole result is ready. Carry the count forward across revisions, branches, agents, chats and handoffs. A different finding or a new name for the work leaves the count unchanged.
+
+One review includes every required check and independent signoff. For example, a software project may require separate checks before commit, push and merge. Run each on the revision it covers. An early rejection, an incomplete verdict or a timeout without clearance uses up that attempt. Waiting for a running check, diagnosing an error, trying a sample and testing a specific fix do not start a new review. A routine edit needs only the checks appropriate to its effects.
+
+| Outcome | What the lead agent does |
+| --- | --- |
+| All required checks pass | Finish the authorized delivery. Keep owner acceptance separate. Leave optional improvements for later. |
+| First review fails | Group findings by cause. Identify the requirement, why the problem escaped earlier checks and how much the work has grown. Stop early if the fix would exceed your authority or you have no safe way forward. Otherwise fix the causes, verify the original cases and check the effects. Only then may you retry once. |
+| Second review fails | Stop fixes and further checks for this result, even if a different problem looks easy to fix. Collect results from checks already running. Keep delivery blocked and continue only independent, authorized work. |
+
+After a failure, report the attempt number, what was resolved, what remains, new findings, any change in scope and the next step. When you stop, save the revision, evidence, causes, remaining work and restart condition in the existing plan. Propose a different approach. **Only a fresh, explicit decision from the owner can restart the stopped work.**
+
+[Try a report that fails twice for different reasons](examples/financial-analysis/README.md#what-if-the-second-review-fails).
+
 ### Recover a project
 
 When plans disagree, reconstruct the goal from the owner's decisions, task history and actual results. Separate commitments, proposals and unresolved contradictions. For a status question or read-only audit, report the discrepancy and the available next step.
@@ -98,7 +114,7 @@ When asked to restore order, reconcile the existing plan, retaining task labels,
 
 ### Investigate a repeated error
 
-Stop repeating the same attempt. Locate the first point where the result differs from the expectation. Choose the remedies that address the cause.
+Apply the [stop rule](#when-to-stop-reviewing) first. While work remains authorized, trace different symptoms of the same error back to the first point where the result differs from the expectation. Choose the remedies that address the cause.
 
 1. **Task** — correct the cause and check dependent results.
 2. **Process** — establish why the earlier check missed it. Improve the instruction or test where that helps.
@@ -118,6 +134,8 @@ For a requested recurring check, define its purpose, sources, permitted actions,
 
 Match the strength of the check to the consequences of error. Identify the version, inputs, conditions, method, expected result and observed result. A short reference can be enough. Make material checks reproducible. Preserve earlier evidence and reuse it where the changes and dependencies allow. Label anything unverified.
 
+Before a full review, trace each critical requirement from input to outcome. Where an error can go unnoticed, try an ordinary case, a boundary case and an invalid input. Compare equivalent inputs in different forms. For example, two supported date formats should give the same month and total. An invalid date should surface before the report goes out.
+
 ### Compare project states
 
 On resumption, check the states that affect the decision. For a full audit, cover all applicable states.
@@ -136,7 +154,9 @@ Differences can be intentional. Say which version fits this task and why. If a l
 
 Require independent review for critical changes to calculations, data integrity, access or equipment control. For a large change across components, have an independent reviewer check the integrated result. Use a separate context. Supply the requirements, revision, inputs, restrictions, known risks, discrepancies and evidence. Ask the reviewer to derive the expected result before hearing the implementer's rationale. If required review is unavailable, keep that condition open.
 
-Consolidate findings. Recheck corrections and their effects. Widen checks for affected dependencies, new evidence or project rules. Optional improvements can wait.
+If reviewers split the work by subject, assign someone to follow the whole process across those boundaries. Share earlier findings, causes and test cases on a retry. Compare revisions using reproducible examples to distinguish an earlier oversight from a problem introduced by the fix. Say when the cause is uncertain.
+
+Consolidate findings. Check corrections and their effects. Widen checks for affected dependencies, new evidence or project rules within the [review limit](#when-to-stop-reviewing). Optional improvements can wait.
 
 ### Try a small batch first
 

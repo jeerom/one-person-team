@@ -39,6 +39,12 @@ The same filename can hide a change that matters. [Try it on your own project 鈫
 
 For a typo, just ask for the edit. Use the method when work spans sessions, versions or decisions.
 
+## When should the agent stop?
+
+The first review catches a double deduction. The agent fixes it. The next review finds a missing order. Should it keep going?
+
+**PM 2.4 gives the agent one full review and at most one retry.** After a second failure, the agent stops work on that result, records the evidence and proposes a different approach. You decide whether to restart. [Try the example](examples/financial-analysis/README.md#what-if-the-second-review-fails) or [read the rule](METHOD.md#when-to-stop-reviewing).
+
 ## Try a worked example
 
 Each fictional case includes a prompt you can try, two illustrative replies and a plan entry you can reuse.
@@ -55,10 +61,10 @@ Use the [short prompt](QUICKSTART.md#use-your-own-project) in any chat. If you u
 npx skills add jeerom/one-person-team
 ```
 
-Choose the skills, your agent and project scope when prompted. [See the commands for one skill or all three](QUICKSTART.md#install-with-the-skills-cli) or [download the complete Markdown kit](https://github.com/jeerom/one-person-team/archive/refs/heads/main.zip).
+Choose the skills, your agent and project scope when prompted. [See the commands for one skill or all three](QUICKSTART.md#install-with-the-skills-cli) or [download the complete Markdown kit](https://github.com/jeerom/one-person-team/releases/download/v2.4/one-person-team-pm2.4.zip).
 
 ## Help improve the method
 
 What happened when you reopened a project in a new chat? [Share a small, anonymized example](https://github.com/jeerom/one-person-team/issues/new) or [pick a first task](https://github.com/jeerom/one-person-team/issues?q=is%3Aissue%20is%3Aopen%20label%3A%22good%20first%20issue%22). The [contribution guide](CONTRIBUTING.md) shows what makes a report useful. Please keep private files and conversations out of public issues.
 
-**PM 2.3** 路 [Sources and acknowledgments](SOURCES.md) 路 [CC BY 4.0 for the guides and examples, MIT for the skills](LICENSE)
+**PM 2.4** 路 [Sources and acknowledgments](SOURCES.md) 路 [CC BY 4.0 for the guides and examples, MIT for the skills](LICENSE)

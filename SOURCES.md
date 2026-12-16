@@ -6,7 +6,7 @@ One-Person Team adapts project management practices to a single owner working wi
 
 ## Working with AI agents
 
-Thanks to **Łukasz Badowski** for [Manage AI Software Projects](https://github.com/lukaszbadowski/manage-ai-software-projects). The following ideas informed PM 2.3.
+Thanks to **Łukasz Badowski** for [Manage AI Software Projects](https://github.com/lukaszbadowski/manage-ai-software-projects). The following ideas informed PM 2.3 and remain in PM 2.4. One-Person Team adds its own [limit on full readiness reviews](METHOD.md#when-to-stop-reviewing).
 
 - [Agent operating practices](https://github.com/lukaszbadowski/manage-ai-software-projects/blob/a9aa3233d4daed83cde358c03fbfeb5e60edfede/skills/manage-ai-software-projects/references/ai-agent-practices.md) informed the independent review, small trial and repeated-error guidance.
 - [Project rulebook](https://github.com/lukaszbadowski/manage-ai-software-projects/blob/a9aa3233d4daed83cde358c03fbfeb5e60edfede/skills/manage-ai-software-projects/references/project-rulebook.md) informed the use of a representative task to check that work can resume.

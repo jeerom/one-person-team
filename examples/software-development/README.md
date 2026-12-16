@@ -38,7 +38,7 @@ copying all 120 notes. Use only these rows for the exercise.
 
 The owner authorized the fix on copies. The agent could migrate the full archive to a separate directory once the corrected trial passed independent review.
 
-The agent tested the old lookup against IDs 8 and 80, fixed the lookup and repeated the trial. A reviewer received the source rows and the corrected trial output and independently checked the content and link destinations before the agent copied all 120 notes to a separate directory. The agent then compared the entire copy with the source and restarted the test application to check lookup by every original ID.
+The agent tested the old lookup against IDs 8 and 80, fixed the lookup and repeated the trial. The three-note trial tested the fix. The [full readiness review](../../METHOD.md#when-to-stop-reviewing) began with the check of the entire archive. A reviewer received the source rows and the corrected trial output and independently checked the content and link destinations before the agent copied all 120 notes to a separate directory. The agent then compared the entire copy with the source and restarted the test application to check lookup by every original ID.
 
 | Task | Entry in the existing plan |
 | --- | --- |
