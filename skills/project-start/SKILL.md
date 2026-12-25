@@ -1,18 +1,26 @@
 ---
 name: project-start
-description: "Use when the owner wants to start a project, organize a new workstream, define a first milestone, or talk through a new idea before committing to a plan."
+description: "Use when starting a project, organizing a new workstream or defining the first useful result for a new idea."
 ---
 
 # Start a project
 
-Help the owner choose the first useful result and how to recognize it. For a routine change inside an existing project, do the task directly. A fresh chat alone is no reason to repeat an interview.
+Define the first useful result and how the owner can judge it. An idea can start in chat. Handle routine edits directly. Reuse earlier decisions when a new chat begins.
 
-1. **Look first.** Identify the project, request, permissions and constraints. Use existing decisions, the current plan and a sample input if available. A new idea can start in chat. If you have the full PM 2.4 kit, see §§1–2 of `METHOD.md` in its root.
-2. **Ask only what matters.** Who needs to do what? Which inputs, definitions, risks or permissions affect the next step? Group unresolved independent questions, recommend an answer and give a reason. Defer dependent questions. If enough is known, proceed.
-3. **Show one path.** Trace a real input to its use, including handoffs, errors and acceptance. Respect the pilot size. Name missing cases and distinguish invented examples from source data. Say which tools are useful now, which condition would justify another and what can wait.
-4. **Match the work to the risk.** For recurring work, preserve the source, update steps and a known check. For risky changes, specify what to preserve, when to stop and how to recover. Try important variations on copies before any authorized bulk change. Critical changes still require independent review. A passing pilot covers only what it tested.
+## Before asking
 
-   Plan one full readiness review per result with all required approvals. An early rejection, incomplete verdict or timeout without clearance counts as a failure. Allow one retry only after correcting and testing the causes. If it fails, stop fixes and checks on that result until the owner explicitly decides to restart. A new version keeps the same count. Focused trials stay separate.
-5. **Act within the request.** For an interview or proposal, answer in chat. If asked to organize work, update the existing plan with local decisions, checks and remaining obligations. If asked to execute, do the first authorized task and verify it. Installation, scheduling and release require their own authority.
+Check the request, local rules, decisions, existing plan and a sample input if available. Identify the user, intended use, cost of error, what must survive and limits on data, tools, access, spending and publication.
 
-**Example** · “Which clients lose us money?” Sales and returns can establish net revenue. Ask which costs to include before calling the result profit. Try one order with a return first and keep the full client list in scope.
+Ask only about unresolved choices that affect the outcome, check or authority. Group independent questions and recommend answers with reasons. Silence grants no permission. Continue work that does not depend on the answers.
+
+## Pick the first step
+
+Trace one input through handoffs, errors and acceptance. Separate examples from real inputs. State trial limits and missing cases. Use required skills. Add an optional one only for needed expertise, a tool or a distinct check. Say what can wait and what would change that choice.
+
+- For recurring work, preserve the source, refresh steps and a known check.
+- For risky work, set stop and recovery conditions. Try a representative subset before bulk changes. Require independent review for critical changes and large integrations.
+- Plan one full readiness review per result with all required approvals. Rejection, an incomplete verdict or timeout without clearance counts. Focused trials stay separate. Correct causes and check their effects before the sole retry. A second failure stops fixes and checks until a fresh, explicit owner decision. New versions and chats keep the count.
+
+For an interview or proposal, reply in chat. When organizing work, record decisions, checks and obligations in the existing plan or start one if needed. Do and verify only authorized work. Installation and scheduling need separate requests. Follow the project’s release and acceptance rules.
+
+[PM 2.5 · Starting a project](https://github.com/jeerom/one-person-team/blob/v2.5/METHOD.md#2-start-with-the-person-who-will-use-the-result)

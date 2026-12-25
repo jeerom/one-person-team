@@ -1,36 +1,31 @@
 ---
 name: project-doc-audit
-description: "Use when asked to audit a project, find missing requirements, assess project documentation, check readiness claims or examine workflow and skill choices."
+description: "Use when asked to audit a project, its documentation, requirements, readiness claims, workflow or choice of skills."
 ---
 
 # Audit a project
 
-Report in chat by default. Change only what the owner explicitly requests. Keep a single file, calculation or skill question narrow. Choose the named project, then the clear conversational target, then the current project. Clarify competing targets before accessing data.
+**Report in chat by default.** Change only what the owner explicitly requests. An audit cannot restart stopped work. Use the named project, then a clear target from context, then the current project. Clarify competing targets before accessing data.
 
-## Establish scope
+For a narrow question, start with the claim and its source. For a full audit, cover each material outcome below. Find the original request, approved changes, local rules and applicable edition. State any missing basis. For a repeat audit, start with changes and prior findings. Mark resolved, open and recurring issues against the same criteria.
 
-Start from the owner's request, approved changes, local rules, current plan and evidence. Follow links to the actual material. Distinguish current rules from historical snapshots. If an earlier audit exists, check its open findings, changes since then and affected original criteria. State missing sources and any sampling limits. For a full audit use the following checks, expanding with the PM 2.4 kit's `METHOD.md` §§4, 7, 8 and 10 when available.
+## Compare commitments and evidence
 
-| Check | What to look for |
-| --- | --- |
-| Coverage | Trace each promised outcome to a criterion, task and evidence or remaining work. Trace tasks back to a need or decision. Separate proposals, preparation and results. |
-| Consistency | Compare definitions, figures, units, periods, versions, links and exceptions for the same object and environment. |
-| Readiness | Compare working, published, delivered, in-use, tested and accepted versions. Check what the backup contains and which restoration was demonstrated. Identify the right starting point. |
-| Evidence | Open the result, test record or decision. Match revision, inputs and coverage. Keep earlier findings open until evidence resolves them. A trial verifies only its scope. |
-| Workflow | Walk through ordinary completion, an owner limit and a missing input. Can independent work continue? Was a recovered plan tried on a real task? |
+- **Coverage.** Trace each goal to a criterion, task and evidence or remaining work. Trace tasks back to a need or decision. Separate proposals, preparation and results.
+- **Consistency.** Open links. Compare sources, plan, instructions and examples for the same object and environment. Check figures, units, periods, versions, exceptions and conditions for resuming. Respect historical snapshots.
+- **Readiness.** Open the result, check record or decision. Match dates, revisions, inputs and coverage. Compare working, published, delivered, in-use, tested and accepted versions. Identify what backups contain, which recovery was demonstrated and where work can resume.
+- **Workflow.** For a new, changed or failing process, trace ordinary completion, an owner limit and a missing input. Distinguish a repaired plan from work executed under it.
 
-Check tool fit in the same pass. Separate available, required and demonstrably used tools. Identify unnecessary reading or repeated work with an example. Protect independent review and mandatory controls. Look for data or implementation faults before blaming tools.
+## Examine the same evidence for wasted work
 
-## Audit repeated reviews
+Which skills were required, available or used? What benefit is supported by evidence? For wasted work, identify the repeated step or the smallest section that would suffice and when to read further. Consider inputs, rules and implementation before blaming a tool. Preserve independent review and mandatory controls.
 
-Trace one requested result across revisions, branches, chats and reviewers. Count one full readiness review with all required approvals, including separate checks before commit, push and merge where applicable. Focused tests and diagnostics are separate. An early rejection, incomplete verdict or timeout without clearance consumes the attempt.
-
-Check whether the agent grouped findings by cause, explained missed errors, assessed changes in scope and verified the fix before the single permitted retry. A second failure, even for a different reason, stops fixes and checks for that result until the owner explicitly authorizes a restart. Identify where work should have stopped, what evidence and remaining work belong in the plan and which independent tasks could continue. An audit alone cannot restart work.
+Count full readiness reviews for one result across revisions, branches, findings, agents and chats. Include every required approval, including separate commit, push and merge checks where applicable. A rejection, incomplete verdict or timeout without clearance counts. Focused tests and diagnostics stay separate. Check how the error escaped earlier checks, how scope changed and whether the fix and its effects were verified before the sole retry. A second failure stops fixes and checks for that result until a fresh, explicit owner decision. Identify the evidence, remaining obligations and independent work that could continue.
 
 ## Report and repair
 
-Lead with findings that change decisions. Give the location, conflicting evidence, impact, proposed fix and way to verify it. State the date, coverage and limits. Can the next task proceed? Which original outcomes still lack proof or acceptance?
+Lead with findings that change decisions. Give the claim, source, conflicting evidence, impact, fix and way to verify it. State limits. For a full audit, include the date, coverage, sampling, next feasible task and outstanding acceptance.
 
-When fixes are requested, preserve history and local edits. Correct the source and affected references. Rewrite only if targeted edits cannot resolve the conflict. Check prior obligations, local safeguards, links and the three paths again. Keep one plan.
+For authorized edits, preserve history, local changes and safeguards. Fix the source and affected references. Rewrite only when targeted edits cannot restore clarity. Recheck obligations, links and affected paths. An audit alone authorizes no trials, installations or removals.
 
-**Example** · A checked sample and a “complete” label leave full coverage unproven. Identify the missing evidence. An audit alone grants no permission to rerun a migration, change access or install tools.
+[PM 2.5 · Project states](https://github.com/jeerom/one-person-team/blob/v2.5/METHOD.md#compare-project-states) · [Workflow and skills](https://github.com/jeerom/one-person-team/blob/v2.5/METHOD.md#review-the-workflow)
