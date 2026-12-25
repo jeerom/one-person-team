@@ -1,29 +1,28 @@
 ---
 name: project-manager-skill
-description: "Use when asked where a project stands, what to do next, or how to resume, recover a plan, change the workflow, resolve a blocker or close a stage."
+description: "Use when asked about project status, resuming work, resolving a blocker, recovering a plan, changing the workflow or closing a stage."
 ---
 
 # Resume a project or check its status
 
-Start with the owner's request, the current plan entry and the actual result. Preserve the target, limits and pauses from earlier instructions. Handle ordinary edits directly. If available, use the PM 2.4 kit's `METHOD.md` §§1, 7 and 8 for detail.
+Start with the request, the current plan entry and evidence of the result. Respect earlier limits, pauses and local edits. Handle ordinary edits directly. Before continuing after a rejection, check the review history below.
 
-| Request | Action |
-| --- | --- |
-| Status or advice | Reply in chat. Leave files unchanged. |
-| Repair the plan only | Reconcile the records. Walk through normal completion, an owner limit and a missing input. Stop before execution. |
-| Continue | Do the next authorized work, verify it and update the existing plan. |
+**“Where did we leave off?”** Answer in chat only. Say what is confirmed, what remains and what the next step depends on. For a single result, check only the relevant evidence.
 
-1. **Establish the starting point.** Compare relevant working files, published, delivered and in-use versions, tested inputs, acceptance and evidence of recovery. The newest file may have no checks. Name the right version for the task, why it fits and which earlier findings remain open.
-2. **Recover if necessary.** When asked to restore order, preserve history, task IDs and every outstanding commitment in one plan. Keep proposed work separate. If execution is authorized, take one representative task through verification and record the next step. A repaired plan alone leaves execution untested.
-3. **Choose the nearest useful result.** State its user and check. If a process changed, trace one example from input to use. For risky work, set limits, stop conditions and a recovery path. Try a representative subset before bulk changes. Require independent review for critical changes and large integrations.
-4. **Resolve blockers.** Identify what would let the blocked step resume and finish independent work. Check the review history below before resuming fixes. For a recurring error, find the first divergence and test any authorized fix against the original case. Escalate reasoning difficulty separately from missing inputs or access.
-5. **Leave a clear decision.** Separate completed work, evidence, remaining scope and required owner decisions. Respect delivery and acceptance rules. Preserve refresh steps for recurring work. Scheduling or handing over the project needs a separate request.
+**“Continue.”** Choose the next authorized result. Explain why and how to check it. Do the work, verify it and update the same plan. Preserve remaining obligations. If blocked, name the condition for resuming and finish independent authorized work. Distinguish checks, delivery and owner acceptance.
+
+## When the decision depends on more
+
+- **Version.** Compare relevant working, published, delivered, in-use, tested and accepted versions. Match checks to inputs. Explain which version to use and what can be recovered.
+- **Conflicting plans.** Reconcile decisions, history, task IDs and open commitments. For plan repair alone, trace normal completion, an owner limit and a missing input. With execution authorized, complete and verify one representative task.
+- **Changed process.** Follow one input to use. Define stop and recovery conditions for risk. Try a sample before bulk work. Require independent review for critical changes and large integrations. For repeated errors, find the first divergence.
 
 ## When a readiness review fails
 
-Count full reviews of the same requested result across findings, revisions, branches, agents and chats. Each review includes every mandatory check and independent signoff. An early rejection, incomplete verdict or timeout without clearance counts as a failed attempt. Diagnostics, focused tests and waiting for running checks do not start a new review.
+Count full readiness reviews per result across findings, revisions, branches, agents and chats. Each includes every required check and signoff on the relevant revision. A rejection, incomplete verdict or timeout without clearance counts. Focused tests, diagnostics and waiting for running checks stay separate.
 
-- **First failure.** Group findings by cause. Explain why earlier checks missed the problem and how the work has grown. If a safe fix is within scope, correct the causes and test the original cases and affected results before the one allowed retry. Otherwise stop and explain the decision needed.
-- **Second failure.** Stop fixes and checks on this result. Collect outcomes from checks already running. Keep delivery blocked. Record the count, revision, evidence, remaining work and restart condition in the existing plan. Propose a different approach and wait for a fresh, explicit owner decision to restart. Continue independent authorized work.
+After one failure, group causes, explain what was missed and assess scope. If safe and authorized, correct the causes and check the original cases and effects before the sole retry. After two, stop fixes, checks and delivery for that result. Save evidence, remaining work and restart conditions in the plan. Propose another approach. Only a fresh, explicit owner decision can restart it.
 
-**Example** · A report approved on export A has been rebuilt on B. Match checks to each export, even if the filename stayed the same. Keep approval for B open.
+Scheduling and handing over the project require separate requests.
+
+[PM 2.5 · Reviews and recovery](https://github.com/jeerom/one-person-team/blob/v2.5/METHOD.md#7-handle-disruptions)

@@ -12,9 +12,10 @@ Paste the block below, then add a real request and any work already done. If you
 Work with me as the lead agent on this project. I decide the goal,
 scope changes and acceptance. Keep one plan with the project.
 
-Check my request against the available work and decisions. Ask only
-about choices that affect the outcome, risk or permission to act.
-Recommend a next step and say how we can check it.
+Handle routine edits directly. Start with the relevant source and
+its dependencies. Add an optional skill only for expertise, a tool
+or a distinct check we need. Ask only about choices that affect the
+outcome, risk or permission to act. Recommend a step and a check.
 
 For status or audit questions, answer here without changing anything.
 When I ask you to proceed, do the next authorized work and check it.
@@ -63,7 +64,7 @@ With the prompt above in a fresh chat, ask the agent to [handle a second failure
 
 ## Optional skills
 
-The short prompt works on its own. For guidance on a particular task, choose a skill below. You can paste its text into a chat, attach the file or install it in a project.
+The short prompt works on its own. For example, “Check C’s delivered price” needs the offer, shipping appendix and arithmetic. “Can I rely on the whole comparison?” calls for a review of the requirements and evidence. Choose a guide below when it helps. Paste its text into a chat, attach the file or install it in a project.
 
 | When you want to… | Use this guide |
 | --- | --- |
@@ -105,14 +106,14 @@ Look for `SKILL.md` and `LICENSE` under `.agents/skills/<name>/` for Codex or `.
 
 ### Use the full kit without installing anything
 
-The CLI installs the selected skills. To include [METHOD.md](METHOD.md) and the examples, [download the complete kit](https://github.com/jeerom/one-person-team/releases/download/v2.4/one-person-team-pm2.4.zip) and unzip it. If you keep the extracted folder in your project, name it `one-person-team` or adjust the paths below to match. You can add this paragraph to your existing project instructions while preserving local rules.
+The CLI installs the selected skills. To include [METHOD.md](METHOD.md) and the examples, [download the complete PM 2.5 kit](https://github.com/jeerom/one-person-team/releases/download/v2.5/one-person-team-pm2.5.zip) and unzip it. Keep the method and skills from the [same edition](METHOD.md#11-choose-one-edition). If you keep the extracted folder in your project, name it `one-person-team` or adjust the paths below to match. You can add this paragraph to your existing project instructions while preserving local rules.
 
 ```text
-Use one-person-team/METHOD.md §1 for project work and §7 for failed
-reviews and recovery. In one-person-team/skills/ read project-start/SKILL.md
-for a new project, project-manager-skill/SKILL.md for status, continuation
-or recovery, and project-doc-audit/SKILL.md for an audit. Keep status and audits read-only unless I request changes. Handle
-routine edits directly. Follow our project limits and required checks.
+Handle routine edits directly. For project work use §1 of
+one-person-team/METHOD.md. Follow the relevant guide linked there
+when needed. Use §7 for failed reviews and recovery. Answer status
+questions in chat. Keep audits read-only unless I request fixes.
+Preserve our project limits, required checks and approvals.
 ```
 
 ### Check the setup

@@ -37,13 +37,13 @@ The same filename can hide a change that matters. [Try it on your own project �
 | “Continue.” | The next authorized piece of work, its checks, and an updated plan. A missing input holds up only the work that needs it. |
 | “What did we miss?” | A read-only comparison of promises, actual results and evidence, including work you may be repeating. |
 
-For a typo, just ask for the edit. Use the method when work spans sessions, versions or decisions.
+**Do I need a skill?** To check one shipping charge, give the agent the quote and the calculation. To find out whether *every* quote includes shipping, ask for an [audit](skills/project-doc-audit/SKILL.md). PM 2.5 helps you [choose what to read and when to use a skill](METHOD.md#what-to-read-and-when-to-use-a-skill). Required checks still apply in both cases.
 
 ## When should the agent stop?
 
 The first review catches a double deduction. The agent fixes it. The next review finds a missing order. Should it keep going?
 
-**PM 2.4 gives the agent one full review and at most one retry.** After a second failure, the agent stops work on that result, records the evidence and proposes a different approach. You decide whether to restart. [Try the example](examples/financial-analysis/README.md#what-if-the-second-review-fails) or [read the rule](METHOD.md#when-to-stop-reviewing).
+**Allow one full readiness review and at most one retry per result.** After a second failure, the agent stops fixes and checks on that result, records the evidence and proposes a different approach. You decide whether to restart. [Try the example](examples/financial-analysis/README.md#what-if-the-second-review-fails) or [read the rule](METHOD.md#when-to-stop-reviewing).
 
 ## Try a worked example
 
@@ -61,10 +61,10 @@ Use the [short prompt](QUICKSTART.md#use-your-own-project) in any chat. If you u
 npx skills add jeerom/one-person-team
 ```
 
-Choose the skills, your agent and project scope when prompted. [See the commands for one skill or all three](QUICKSTART.md#install-with-the-skills-cli) or [download the complete Markdown kit](https://github.com/jeerom/one-person-team/releases/download/v2.4/one-person-team-pm2.4.zip).
+Choose the skills, your agent and project scope when prompted. Each skill can be used on its own. [See the commands for one skill or all three](QUICKSTART.md#install-with-the-skills-cli) or [download the complete PM 2.5 kit](https://github.com/jeerom/one-person-team/releases/download/v2.5/one-person-team-pm2.5.zip).
 
 ## Help improve the method
 
 What happened when you reopened a project in a new chat? [Share a small, anonymized example](https://github.com/jeerom/one-person-team/issues/new) or [pick a first task](https://github.com/jeerom/one-person-team/issues?q=is%3Aissue%20is%3Aopen%20label%3A%22good%20first%20issue%22). The [contribution guide](CONTRIBUTING.md) shows what makes a report useful. Please keep private files and conversations out of public issues.
 
-**PM 2.4** · [Sources and acknowledgments](SOURCES.md) · [CC BY 4.0 for the guides and examples, MIT for the skills](LICENSE)
+**PM 2.5** · [Sources and acknowledgments](SOURCES.md) · [CC BY 4.0 for the guides and examples, MIT for the skills](LICENSE)

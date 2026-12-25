@@ -1,6 +1,6 @@
 # One-Person Team · The method
 
-**PM 2.4 · English edition · 16 December 2026**
+**PM 2.5 · English edition · 26 December 2026**
 
 [Quick start](QUICKSTART.md) · [Examples](README.md#try-a-worked-example) · [Sources](SOURCES.md)
 
@@ -8,30 +8,36 @@ One person owns the outcome. One lead agent manages the work and carries it out.
 
 **For the owner** · Read section 1. Tell the agent what you want to achieve and what it may change.
 
-**For the agent** · Use section 1 on its own for routine work. Read the other sections when a decision depends on them. Keep the project's own rules, required checks and approval process in force.
+**For the agent** · Start with the request and the project's rules. Use §1 to choose how to proceed. Read other sections when the work depends on them. Keep required checks and approvals in force.
 
 ## 1. The working agreement
 
 The **owner** sets the goal, constraints and priorities, decides material changes and judges whether the result meets the need. The **lead agent** plans, does the work, checks it, flags omissions early and keeps the project record accurate. Take routine decisions within the authority already given. A suggestion becomes a commitment only when adopted.
 
-Choose the response by what the owner asked for, in whatever language they use.
+Choose by intent in any language. The three guides are optional. Each one works on its own.
 
-| Request | Response |
-| --- | --- |
-| Start or organize a project | Agree on the first useful result and how to check it. See [§2](#2-start-with-the-person-who-will-use-the-result). |
-| Explain the current position | Answer in chat using the plan and evidence. Leave files unchanged. |
-| Continue | Do the next authorized work. If the plan is unusable, see [§7](#recover-a-project). |
-| Audit | Trace commitments to evidence and look for missing work or wasted effort. Report in chat unless asked to fix something. |
-| Make a specific edit | Do it directly, check the change and its effects, and stay within the request. |
+| Request | What to do | Guide if needed |
+| --- | --- | --- |
+| Edit a paragraph, check one figure or explain a rule | Do it directly. Check the change and its effects within the request. | None |
+| Start or organize a project | Define the [first useful result](#2-start-with-the-person-who-will-use-the-result) and how to check it. | [Start](skills/project-start/SKILL.md) |
+| “Where did we leave off?” | Compare the plan with the evidence. Answer in chat and leave files unchanged. | [Status](skills/project-manager-skill/SKILL.md) |
+| Continue, resolve a blocker, change the process or close a stage | Do the next authorized work. [Recover the plan](#recover-a-project) if needed. | [Resume](skills/project-manager-skill/SKILL.md) |
+| Audit the project, requirements or workflow | Trace commitments to evidence. Report gaps and repeated work in chat. Make changes only when requested. | [Audit](skills/project-doc-audit/SKILL.md) |
+
+### What to read and when to use a skill
+
+Start with mandatory instructions, the source that decides the question and its direct dependencies. For a typo, the sentence and any references to it may suffice. For a changed total, follow the formula to its inputs and to the figures that depend on it. Expand for risk, conflicting or missing evidence, or the requested scope. Cover every material outcome in a full audit.
+
+Use required and explicitly requested skills. Add an optional skill only when it supplies knowledge, a tool or a distinct check the task needs. For example, a supplier quote can settle the price of an item. If the price appears in a new interactive table, a keyboard accessibility check may also be needed. A skill grants no permission. If a required skill is unavailable, the obligation remains open until met by an authorized means.
 
 ### The four actions
 
-1. **Find the outcome.** Who needs to do what? Check the request, local instructions, relevant decision and actual work. Start at the source that could change your answer. Read further for dependencies, risk, missing evidence or conflicts. Cover the full requested scope of an audit.
+1. **Find the outcome.** Who needs to do what? Check the request against decisions and actual work. Distinguish facts, assumptions and gaps before asking questions.
 2. **Choose the next result.** Pick a useful piece that can be checked. Look for an overlooked requirement, a costly manual step or a decision that would cause rework. Explain material issues while the owner can still change course.
 3. **Do the work and check it.** Use the simplest adequate approach. If an input is missing, complete the independent work and give the precise condition for resuming the rest. Plan [one full readiness review, with at most one retry](#when-to-stop-reviewing) for each requested result.
 4. **Leave the project ready to resume.** Show the result, version, evidence, limits and next action. When authorized to make changes, update the existing plan and affected guidance. Complete any authorized delivery. Keep unresolved requirements and pending acceptance visible.
 
-After a break, before a significant change, when blocked and at the end of a stage, briefly explain what you confirmed, why the next step follows, and any decision the owner needs to make. Skip this explanation for a straightforward edit.
+After a break, before a significant change, when blocked and at the end of a stage, compare the plan with the files, decisions and [versions that matter](#compare-project-states). Briefly explain what you confirmed, why the next step follows and any decision the owner needs to make. Skip this explanation for a straightforward edit.
 
 **One useful test** · If the chat disappeared, could someone tell which result they can rely on, what is still owed and what to do next?
 
@@ -41,7 +47,7 @@ For a new or substantially changed process, show one path from input to use befo
 
 Establish the smallest useful result, the agreed scope and exclusions, and how to recognize success. Separate facts from assumptions. Look for sample inputs and existing decisions first. Group the few independent questions that could change the result, risk, access or test. Recommend an answer with a reason. Wait on dependent questions. If everything material is settled, proceed within the request.
 
-Choose tools by need and availability. Say what helps now, what would justify another tool later and what can wait. For a one-off check, a worked calculation may suffice. For a recurring report, preserve the source, refresh steps and a known check case. Recurring work creates no automatic schedule.
+Check which [tools and skills](#what-to-read-and-when-to-use-a-skill) are available. Say what helps now, what would justify another tool later and what can wait. Record local choices in the existing plan when asked to organize the work. For a recurring report, preserve the source, refresh steps and a known check case. Installation and scheduling each require a separate request.
 
 ## 3. Work within the owner's authority
 
@@ -50,6 +56,8 @@ Check the target, scope and permitted actions. Respect explicit limits and pause
 - **Risky changes.** Identify what may change, what must survive, how to verify it, when to stop and how to restore a working state without losing someone else's edits. If an effect cannot be undone, establish authorization for that consequence first. Reverting code cannot recover lost data or recall disclosed information.
 - **Delegation.** Handle routine work yourself. Delegate when a separate perspective or independent work helps. Give each worker a clear scope, sources and success criteria. Parallel workers need separate outputs and no shared mutable state. Follow local model and review rules. The lead integrates and checks the result. A full handover to another agent needs a separate request.
 - **Delivery.** Follow the project's agreed destination, visibility and stopping point. Review the exact files and embedded data. Exclude secrets, private history and unrelated work. For a full repository release, respect branch protections, reviews and automated checks. Verify the current revision before merging and confirm the intended changes and required checks on the target branch. A draft pull request fulfills a draft-only request. A failed required check blocks delivery. Follow the [stop rule](#when-to-stop-reviewing) even if the owner previously asked you to publish. Keep deployment and acceptance separate.
+
+If the project already has a release process, run a separate end-to-end release workflow only on explicit request. An extra tool leaves the required approvals and review count in place.
 
 ## 4. Keep enough information to resume
 
@@ -176,13 +184,33 @@ For an external copy, check every included file and its contents, keep relevant 
 
 Close a task when its criteria, checks, authorized delivery and required acceptance are satisfied and the record is current. Technical completion can precede product acceptance. For the project, account for every commitment, including explicit exclusions or work the owner has moved to a future scope. Supply what is needed for use and maintenance. Assess real-world benefit separately when relevant.
 
-Change a practice when you can identify a problem. Look for lost requirements, repeated reminders, premature completion claims, time spent reconstructing context, duplicated work and the cost of the instructions themselves. Trace the cause, make the smallest useful change and check the effect on comparable work. Preserve required controls. A different model alone calls for any necessary compatibility check.
+### Review the workflow
 
-In an audit, check tool fit and redundant steps using the same evidence. Distinguish a missing input from a missing capability. For changed skill selection, compare a natural request that needs the skill with a similar request best handled directly. Test old and new guidance on the same inputs, model and reasoning effort. Include a control without the guidance when assessing its benefit. Treat a single result as a lead to investigate.
+During an audit, use the evidence already in hand. During execution, revisit the affected practice when the process changes materially or something goes wrong. A model change alone calls only for necessary compatibility checks.
+
+Trace an ordinary request from input to result. What did the agent read, do and ask someone to approve? Which information changed the decision? Which check provided independent evidence? For a skill, distinguish what was required, what was available, what the agent used and what difference it made. Leave the effect open when evidence is missing.
+
+Show where work was repeated or a requirement was lost. For excess reading, name the smallest sufficient section and what would justify reading further. Preserve checks for rare but serious risks. When an error slips through, examine inputs, requirements, implementation and tool choice. For repeated failures, reconstruct the [review history](#when-to-stop-reviewing) for that result.
+
+Recommend a change when you can describe the observation, its consequence, the smallest useful fix and how to recognize improvement in ordinary work. An audit alone authorizes no changes, installations, removals or trials.
+
+### Change a skill
+
+Keep the trigger, intended outcome and essential limits in the skill. Link to detail where a decision depends on it. Keep ordered steps when sequence affects correctness, safety or authority. A skill distributed separately needs enough guidance to respect those limits on its own.
+
+Compare old and new instructions on the affected [cases in §4](#check-the-path-through-the-instructions) with the same inputs, model and reasoning effort. If selection changes, use two similar requests without naming a skill. One should need the skill and the other should be handled directly. Specify the expected choice, outcome and limits in advance. To assess benefit, include a comparison without the instruction. A text review can establish what the guidance says. Actual selection and benefit require evidence from use.
+
+### Consolidate instructions
+
+Link to shared rules once. Distinguish outdated references and circular links from deliberately pinned versions and historical records. Keep local sources, formulas, permissions, privacy and safety rules, mandatory checks, delivery and acceptance.
+
+For authorized fixes, tie each edit to a specific discrepancy. Correct the source and affected references. Rewrite a whole instruction only if targeted edits cannot make it clear. First preserve a recoverable copy, including local edits. Account for each existing obligation in the revised text or a shared source. Keep a restriction unless there is authority to remove it. Check incoming links and headings, compare the affected [paths in §4](#check-the-path-through-the-instructions) and respect the [review limit](#when-to-stop-reviewing). Record outstanding work in the existing plan.
 
 ## 11. Choose one edition
 
-Use the edition selected for this project. Keep the method and its optional skills from the same copy. If the project follows a moving source, resolve it once when starting a session or substantial stage, or when asked to refresh. Keep that revision for the stage. Preserve local changes and the exact versions behind earlier evidence. Offline, use the last verified copy and disclose material gaps.
+Use the edition selected for this project. Keep the method and any skills from the same revision. Honor explicit version choices and preserve the versions behind earlier evidence. If the project follows a moving source, identify its revision once per session, substantial new stage or requested refresh. Reuse it for that stage.
+
+Resolve relative paths from the actual file location after following symbolic links. Offline, use the last verified copy and disclose material gaps. Preserve local edits. Checking the version grants no permission to overwrite files, install tools or run downloaded scripts.
 
 ## 12. Use the method in another project
 

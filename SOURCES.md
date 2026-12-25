@@ -6,7 +6,9 @@ One-Person Team adapts project management practices to a single owner working wi
 
 ## Working with AI agents
 
-Thanks to **Łukasz Badowski** for [Manage AI Software Projects](https://github.com/lukaszbadowski/manage-ai-software-projects). The following ideas informed PM 2.3 and remain in PM 2.4. One-Person Team adds its own [limit on full readiness reviews](METHOD.md#when-to-stop-reviewing).
+OpenAI’s [Rethinking skills and prompts for GPT-6 Astra](https://developers.openai.com/blog/rethinking-skills-and-prompts-for-gpt-6-astra) informed the shorter skill descriptions and [guidance on what to read](METHOD.md#what-to-read-and-when-to-use-a-skill) in PM 2.5. The kit keeps essential limits in each skill so it can be used separately.
+
+Thanks to **Łukasz Badowski** for [Manage AI Software Projects](https://github.com/lukaszbadowski/manage-ai-software-projects). The following ideas informed PM 2.3 and remain in PM 2.5. One-Person Team added its own [limit on full readiness reviews](METHOD.md#when-to-stop-reviewing) in PM 2.4.
 
 - [Agent operating practices](https://github.com/lukaszbadowski/manage-ai-software-projects/blob/a9aa3233d4daed83cde358c03fbfeb5e60edfede/skills/manage-ai-software-projects/references/ai-agent-practices.md) informed the independent review, small trial and repeated-error guidance.
 - [Project rulebook](https://github.com/lukaszbadowski/manage-ai-software-projects/blob/a9aa3233d4daed83cde358c03fbfeb5e60edfede/skills/manage-ai-software-projects/references/project-rulebook.md) informed the use of a representative task to check that work can resume.
