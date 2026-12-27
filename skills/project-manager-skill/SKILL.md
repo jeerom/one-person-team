@@ -25,4 +25,4 @@ After one failure, group causes, explain what was missed and assess scope. If sa
 
 Scheduling and handing over the project require separate requests.
 
-[PM 2.5 · Reviews and recovery](https://github.com/jeerom/one-person-team/blob/v2.5.1/METHOD.md#7-handle-disruptions)
+[PM 2.5 · Reviews and recovery](https://github.com/jeerom/one-person-team/blob/v2.5.2/METHOD.md#7-handle-disruptions)

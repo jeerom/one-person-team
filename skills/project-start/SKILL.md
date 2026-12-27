@@ -23,4 +23,4 @@ Trace one input through handoffs, errors and acceptance. Separate examples from 
 
 For an interview or proposal, reply in chat. When organizing work, record decisions, checks and obligations in the existing plan or start one if needed. Do and verify only authorized work. Installation and scheduling need separate requests. Follow the project’s release and acceptance rules.
 
-[PM 2.5 · Starting a project](https://github.com/jeerom/one-person-team/blob/v2.5.1/METHOD.md#2-start-with-the-person-who-will-use-the-result)
+[PM 2.5 · Starting a project](https://github.com/jeerom/one-person-team/blob/v2.5.2/METHOD.md#2-start-with-the-person-who-will-use-the-result)
