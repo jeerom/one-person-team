@@ -58,6 +58,10 @@ R-2 — C costs 890 each. We still need the shipping appendix to rank all three.
 
 The next session needs access to the saved note and any evidence it relies on. If the agent cannot save changes, put its update back into the same plan yourself.
 
+## Deliver the whole comparison
+
+Continue the same fictional project. The owner asks for the complete comparison in chat after the shipping appendix arrives. Give all three delivered totals, the terms and the source of each shipping charge, then state what remains for the owner. A note about C alone would leave out the alternatives. Check your answer against the [offers and the appendix](examples/research/README.md#from-two-lists-to-a-checked-comparison). Mark acceptance only when the owner has decided on that comparison.
+
 ## Try the stopping rule
 
 With the prompt above in a fresh chat, ask the agent to [handle a second failure](examples/financial-analysis/README.md#what-if-the-second-review-fails). Look for a blocked result, the evidence from both reviews and a decision left to you. Focused tests during development stay separate from the [full review](METHOD.md#when-to-stop-reviewing).
@@ -106,7 +110,7 @@ Look for `SKILL.md` and `LICENSE` under `.agents/skills/<name>/` for Codex or `.
 
 ### Use the full kit without installing anything
 
-The CLI installs the selected skills. To include [METHOD.md](METHOD.md) and the examples, [download the complete 2.5.2 kit](https://github.com/jeerom/one-person-team/releases/download/v2.5.2/one-person-team-pm2.5.2.zip) and unzip it. Keep the method and skills from the [same edition](METHOD.md#11-choose-one-edition). If you keep the extracted folder in your project, name it `one-person-team` or adjust the paths below to match. You can add this paragraph to your existing project instructions while preserving local rules.
+The CLI installs the selected skills. To include [METHOD.md](METHOD.md) and the examples, [download the complete 2.6 kit](https://github.com/jeerom/one-person-team/releases/download/v2.6/one-person-team-pm2.6.zip) and unzip it. Keep the method and skills from the [same edition](METHOD.md#11-choose-one-edition). If you keep the extracted folder in your project, name it `one-person-team` or adjust the paths below to match. You can add this paragraph to your existing project instructions while preserving local rules.
 
 ```text
 Handle routine edits directly. For project work use §1 of

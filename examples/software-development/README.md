@@ -69,4 +69,30 @@ that function.
 
 **Plan entry · R-1.** Keep the compatibility claim open. Record the interpreter path and version inside the hook. If support for 3.9 stays in scope, use compatible syntax and verify the same check on 3.9 and in the recipient’s environment. Changing the support promise requires the owner’s decision. Acceptance of the copied notes still stands.
 
+## Did the rerun prove a fix?
+
+Here is a separate fictional case. Read the two logs in chat. No changes to your machine are needed.
+
+```text
+The archive check failed on Monday and passed on Tuesday. Did anyone
+fix it? The code, inputs and test are identical. Audit this claim only.
+
+A test creates a new temporary file on Linux. It requests 0666 and
+expects the resulting permission bits to be exactly 0644. The parent
+directory has no default ACL. Nothing changes the permissions afterward.
+
+Run       Creation mask (umask)   Actual bits   Test
+Monday    077                     0600          Fail
+Tuesday   022                     0644          Pass
+
+The written requirement only says the file owner must be able to read and
+write the file. What if the test compared only those two bits?
+```
+
+**Illustrative reply**
+
+> The [creation mask](https://man7.org/linux/man-pages/man2/umask.2.html) removes bits from the requested permissions. Monday’s mask removed all group and other access. Tuesday’s removed only their write access. Both files gave the owner read and write permission. A test of those two bits would pass on both days. The exact comparison also tests who else can read the file. The mask changed between runs. The same code would still fail the exact check under Monday’s conditions.
+
+**Plan entry · R-2.** The exact check still fails under `077` with this code. Confirm whether anyone else needs access. If owner access is the whole requirement, test those bits and verify both cases. If the project owner requires a particular sharing policy, test that policy explicitly. Keep the existing restrictions in place while the decision is open.
+
 [Kit home](../../README.md) · [Method](../../METHOD.md)
