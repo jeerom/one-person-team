@@ -53,6 +53,8 @@ Each fictional case includes a prompt you can try, two illustrative replies and 
 - **[Check an April report](examples/financial-analysis/README.md)** · One order balances, yet the total is off by 500.
 - **[Compare three suppliers](examples/research/README.md)** · One shipping price is missing. How much could it change the decision?
 
+**New in 2.5.1** · [Would the release check run?](examples/software-development/README.md#would-the-release-check-run) Two checks passed on the same Python version. Can the team promise support for an older one? The updated [audit guide](skills/project-doc-audit/SKILL.md) also covers changes to untouched fields and lost sources when two amounts match.
+
 ## Install the optional skills
 
 Use the [short prompt](QUICKSTART.md#use-your-own-project) in any chat. If you use an agent such as Codex or Claude Code, you can also install the guides for starting, resuming and auditing projects. Run this in your project folder with Git and Node.js 22.20 or newer.
@@ -61,7 +63,7 @@ Use the [short prompt](QUICKSTART.md#use-your-own-project) in any chat. If you u
 npx skills add jeerom/one-person-team
 ```
 
-Choose the skills, your agent and project scope when prompted. Each skill can be used on its own. [See the commands for one skill or all three](QUICKSTART.md#install-with-the-skills-cli) or [download the complete PM 2.5 kit](https://github.com/jeerom/one-person-team/releases/download/v2.5/one-person-team-pm2.5.zip).
+Choose the skills, your agent and project scope when prompted. Each skill can be used on its own. [See the commands for one skill or all three](QUICKSTART.md#install-with-the-skills-cli) or [download the complete 2.5.1 kit](https://github.com/jeerom/one-person-team/releases/download/v2.5.1/one-person-team-pm2.5.1.zip).
 
 ## Help improve the method
 

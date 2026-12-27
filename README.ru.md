@@ -50,6 +50,8 @@
 
 [Правило остановки](METHOD.md#when-to-stop-reviewing) и [пример двух отказов по разным причинам](examples/financial-analysis/README.md#what-if-the-second-review-fails) показывают, когда агент должен вернуть решение владельцу.
 
+**Новое в комплекте 2.5.1** · [Сработает ли проверка перед выпуском?](examples/software-development/README.md#would-the-release-check-run) Две проверки прошли на одной версии Python. Можно ли обещать поддержку более ранней версии? Обновлённый [аудит](skills/project-doc-audit/SKILL.md) также помогает заметить потерю данных при изменении соседнего поля и подмену источника при совпадении цен.
+
 ## Установка навыков по желанию
 
 Чтобы сверить стоимость доставки у одного поставщика, дайте агенту предложение и расчёт. Чтобы установить, учтена ли доставка у всех поставщиков и можно ли доверять сравнению, запросите [аудит](skills/project-doc-audit/SKILL.md). В обоих случаях сохраняются обязательные проверки. [Как выбрать навык в PM 2.5](METHOD.md#what-to-read-and-when-to-use-a-skill).
@@ -60,6 +62,6 @@
 npx skills add jeerom/one-person-team
 ```
 
-Каждый навык можно использовать отдельно. Выберите нужные навыки, агента и установку в текущий проект. Доступны [отдельные команды для Codex и Claude Code](QUICKSTART.md#install-with-the-skills-cli) и [полный комплект PM 2.5 в ZIP](https://github.com/jeerom/one-person-team/releases/download/v2.5/one-person-team-pm2.5.zip).
+Каждый навык можно использовать отдельно. Выберите нужные навыки, агента и установку в текущий проект. Доступны [отдельные команды для Codex и Claude Code](QUICKSTART.md#install-with-the-skills-cli) и [полный комплект 2.5.1 в ZIP](https://github.com/jeerom/one-person-team/releases/download/v2.5.1/one-person-team-pm2.5.1.zip).
 
 [Как помочь проекту](CONTRIBUTING.md) · [Источники](SOURCES.md) · [Условия использования](LICENSE)

@@ -46,4 +46,27 @@ The agent tested the old lookup against IDs 8 and 80, fixed the lookup and repea
 
 **Acceptance.** The owner opened Copy B in the test application, found notes 8 and 80 by their IDs, and accepted Copy B for use as the migrated archive. Switching the live application requires a separate instruction.
 
+## Would the release check run?
+
+Try this separate fictional [audit](../../skills/project-doc-audit/SKILL.md) in chat. You can answer it from the prompt alone.
+
+```text
+The owner accepted the copied notes. Can we also say the release check
+works on every supported machine? Audit that claim only. No changes.
+
+The check must work with Python 3.9 or later. The laptop and CI both
+passed on 3.13. The release hook calls python3 check.py. We have no
+record of which interpreter the hook picked on the recipient's machine.
+
+check.py imports links.py. One function in links.py contains a match
+statement, which needs Python 3.10 or later. The check never calls
+that function.
+```
+
+**Illustrative reply**
+
+> The check fails on a supported version. Python 3.9 must parse all of `links.py` during import, including the unused function. It stops before the check runs. The recipient’s actual interpreter is still unknown. The two successful runs cover 3.13.
+
+**Plan entry · R-1.** Keep the compatibility claim open. Record the interpreter path and version inside the hook. If support for 3.9 stays in scope, use compatible syntax and verify the same check on 3.9 and in the recipient’s environment. Changing the support promise requires the owner’s decision. Acceptance of the copied notes still stands.
+
 [Kit home](../../README.md) · [Method](../../METHOD.md)
