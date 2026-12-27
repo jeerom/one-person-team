@@ -41,4 +41,4 @@ Date a full audit. State coverage, sampling, next feasible task and outstanding 
 
 For authorized edits, preserve history, local changes and safeguards. Fix the source and affected references. Rewrite only when targeted edits cannot restore clarity. Recheck obligations, links and affected paths. An audit alone authorizes no trials, installations, removals or schedules.
 
-[PM 2.5 · Project states](https://github.com/jeerom/one-person-team/blob/v2.5.2/METHOD.md#compare-project-states) · [Workflow and skills](https://github.com/jeerom/one-person-team/blob/v2.5.2/METHOD.md#review-the-workflow) · [Review limit](https://github.com/jeerom/one-person-team/blob/v2.5.2/METHOD.md#when-to-stop-reviewing)
+[PM 2.6 · Project states](https://github.com/jeerom/one-person-team/blob/v2.6/METHOD.md#compare-project-states) · [Workflow and skills](https://github.com/jeerom/one-person-team/blob/v2.6/METHOD.md#review-the-workflow) · [Review limit](https://github.com/jeerom/one-person-team/blob/v2.6/METHOD.md#when-to-stop-reviewing)

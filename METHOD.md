@@ -1,6 +1,6 @@
 # One-Person Team · The method
 
-**PM 2.5 · English edition · 26 December 2026**
+**PM 2.6 · English edition · 28 December 2026**
 
 [Quick start](QUICKSTART.md) · [Examples](README.md#try-a-worked-example) · [Sources](SOURCES.md)
 
@@ -70,6 +70,8 @@ Use the project's existing records. A small project can keep both parts in one n
 
 Keep each fact in one primary place. Point summaries to that source. An agent instruction file can point to the brief and plan and give local commands and constraints. Preserve history, update the current text and fix affected examples and links together. Add a separate file only when it solves a real problem. Record actual deadlines and budgets separately from estimates.
 
+When the owner asks for a full release, check the contents against the request and any previous agreed edition. A change to one chapter can still call for the whole manual, its examples and the general quick start. Open the package as the reader will receive it. Can they follow the instructions from the first step through acceptance?
+
 ### Check the path through the instructions
 
 When setting up a process, changing it substantially or investigating a failure, walk through it as the person doing the work. Test three cases.
@@ -87,6 +89,8 @@ Ask separately **Can we get the next result?** and **Can we prove that the entir
 Give each substantial task a stable short label. Keep the result, check, status, evidence, next step and any required acceptance together. Detail near-term work and keep later commitments visible in outline. Distinguish the requirement from the task used to meet it. Separate proposed improvements from approved work.
 
 > **R-2 · Compare all three delivered prices.** A and B checked against their offers. C costs 89,000 before shipping. The final ranking needs C’s shipping appendix. When it arrives, add freight and recheck all three totals. Owner acceptance follows.
+
+“The owner accepts the result” in a list of roles tells you who decides. Mark a result accepted when you can identify the decision and the version and scope it covers. If the check is complete and the decision is pending, record both.
 
 Use any status names that distinguish partial, unverified, blocked, deferred and complete work. Record why a task stopped and what will restart it. Keep completed entries and decisions available. The owner decides whether to remove a commitment.
 
@@ -143,6 +147,16 @@ For a requested recurring check, define its purpose, sources, permitted actions,
 Match the strength of the check to the consequences of error. Identify the version, inputs, conditions, method, expected result and observed result. A short reference can be enough. Make material checks reproducible. Preserve earlier evidence and reuse it where the changes and dependencies allow. Label anything unverified.
 
 Before a full review, trace each critical requirement from input to outcome. Where an error can go unnoticed, try an ordinary case, a boundary case and an invalid input. Compare equivalent inputs in different forms. For example, two supported date formats should give the same month and total. An invalid date should surface before the report goes out.
+
+### What does the check prove?
+
+Derive the expected result from the requirement and the source data. Compare it with what the test or report actually checks. What error could slip through even if the check passes?
+
+- **Reporting.** If the report must include every order, compare order IDs. Dropping an order with a net value of zero leaves the total unchanged.
+- **Saving.** A user edits only the note in an old record and reopens it. Did inactive fields survive? If two suppliers quoted the same price, does the record still identify the right supplier?
+- **A successful rerun.** Compare the conditions of both runs. If a test expected `0644` but a temporary file got `0600`, check the permissions the program requested, the file creation mask (`umask`) and what access the task required. [Try the example](examples/software-development/README.md#did-the-rerun-prove-a-fix).
+
+Choose checks that fit the risk and the request. In a read-only [audit](skills/project-doc-audit/SKILL.md), trace the behavior from available evidence and state what still needs a practical test.
 
 ### Compare project states
 
