@@ -106,7 +106,7 @@ Look for `SKILL.md` and `LICENSE` under `.agents/skills/<name>/` for Codex or `.
 
 ### Use the full kit without installing anything
 
-The CLI installs the selected skills. To include [METHOD.md](METHOD.md) and the examples, [download the complete PM 2.5 kit](https://github.com/jeerom/one-person-team/releases/download/v2.5/one-person-team-pm2.5.zip) and unzip it. Keep the method and skills from the [same edition](METHOD.md#11-choose-one-edition). If you keep the extracted folder in your project, name it `one-person-team` or adjust the paths below to match. You can add this paragraph to your existing project instructions while preserving local rules.
+The CLI installs the selected skills. To include [METHOD.md](METHOD.md) and the examples, [download the complete 2.5.1 kit](https://github.com/jeerom/one-person-team/releases/download/v2.5.1/one-person-team-pm2.5.1.zip) and unzip it. Keep the method and skills from the [same edition](METHOD.md#11-choose-one-edition). If you keep the extracted folder in your project, name it `one-person-team` or adjust the paths below to match. You can add this paragraph to your existing project instructions while preserving local rules.
 
 ```text
 Handle routine edits directly. For project work use §1 of
